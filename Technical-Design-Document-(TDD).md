@@ -68,3 +68,17 @@ Membuat game object Image Achievement Pop Up dan buat game object text Header da
 ### 3.5 Fitur Save/Load User progress secara local dan cloud
 3.5.1 Implementasi 1 <br/>
 Kita membuat scene Loading dan membuat script UserProgressData, UserDataManager, dan LoadingController. Buat empty game object Loading dan masukkan script LoadingController. Buka script GameManager dan ResourceController dan ganti variabel TotalGold dengan Gold dari UserDataManager. Pada ResourceController tambahkan index dan ubah variabel level dan update fungsi SetConfig pada Game Manager. Setup Firebase SDK dan buat script AnalyticsManager dan tambahkan di script ResourceController untuk memanggil fungsi AnalyticsManager
+
+## 4. Technical Design
+### 4.1 Class Diagram
+![Class Diagram](https://cdn.discordapp.com/attachments/800975839214043206/895001124019511356/unknown.png)
+
+### 4.2 Activity Diagram
+![Activity Diagram](https://cdn.discordapp.com/attachments/800975839214043206/895008402957279292/unknown.png)
+
+## 5. Administrative Data
+### 5.1 Server
+### 5.2 Database
+### 5.3 Other
+
+## 6. Reusable Codes
