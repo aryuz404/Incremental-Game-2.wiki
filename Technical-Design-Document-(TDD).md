@@ -11,6 +11,34 @@ Version : v1.1 <br/>
 Author : Aurelius Dilectio <br/>
 Changes : Penambahan fitur penyimpanan user progress secara local dan cloud
 
+## Table of Content
+### [Content Version](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#content-version-history) <br/>
+### [1. Introduction](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#1-introduction) <br/>
+[1.1 Purpose & Objective](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#11-purpose--objective) <br/>
+[1.2 Project Scope](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#12-project-scope) <br/>
+### [2. Technical Overview](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#2-technical-overview) <br/>
+[2.1 Target System Requirements](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#21-target-system-requirements) <br/>
+[2.2 Tools Used](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#22-tools-used) <br/>
+[2.3 Engine & Middleware](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#23-engines--middleware) <br/>
+[2.4 File Format](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#24-file-format) <br/>
+[2.5 Technical Code](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#25-technical-code) <br/>
+### [3. Technical Feature](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#3-technical-feature) <br/>
+[3.1 Sistem Auto Collect Resource](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#31-sistem-auto-collect-resource) <br/>
+[3.2 Fitur Tap-tap untuk collect Resource dan angka output yang dihasilkan](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#32-fitur-tap-tap-untuk-collect-resource-dan-angka-output-yang-ditampilkan) <br/>
+[3.3 Fitur Unlock dan Upgrade Resource](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#33-fitur-unlock-dan-upgrade-resource) <br/>
+[3.4 Achievement untuk Unlock Resource dan Jumlah Gold](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#34-achievement-untuk-unlock-resource-dan-jumlah-gold) <br/>
+[3.5 Fitur Save/Load User Progress secara local dan cloud](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#35-fitur-saveload-user-progress-secara-local-dan-cloud) <br/>
+### [4. Technical Design](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#4-technical-design) <br/>
+[4.1 Class Diagram](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#41-class-diagram) <br/>
+[4.2 Activity Diagram](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#42-activity-diagram) <br/>
+### [5. Administrative Data](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#5-administrative-data) <br/>
+[5.1 Server](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#51-server) <br/>
+[5.2 Database](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#52-database) <br/>
+### [6. Reusable Codes](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#6-reusable-codes) <br/>
+[6.1 Restart Module](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#61-restart-module) <br/>
+[6.2 Progress Data Module](https://github.com/aryuz404/Incremental-Game-2/wiki/Technical-Design-Document-(TDD)#62-progress-data-module)
+
+
 ## 1. Introduction
 Incremental Game merupakan sebuah casual game dimana player bertujuan untuk mengupgrade setiap resource yang ada untuk mempercepat progress. Game ini menggunakan elemen tap-tap yang menghasilkan gold untuk memperkaya player. Game ini menggunakan ilmu matematika untuk menghasilkan gold per second dan terus bertambah setiap melakukan upgrade resource.
 
