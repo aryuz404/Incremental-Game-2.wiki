@@ -78,7 +78,31 @@ Kita membuat scene Loading dan membuat script UserProgressData, UserDataManager,
 
 ## 5. Administrative Data
 ### 5.1 Server
+Host IP : 192.168.1.13 <br/>
+Domain Name : console.firebase.google <br/>
+Username : Aurelius Dilectio <br/>
+Password : ******* 
+
 ### 5.2 Database
-### 5.3 Other
+Host IP : 192.168.1.13 <br/>
+Domain Name : console.firebase.google <br/>
+Server Username : Aurelius Dilectio <br/>
+Server Password : ******** <br/>
+DB Username : Aurelius Dilectio <br/>
+DB Password : ********
 
 ## 6. Reusable Codes
+### 6.1 Restart Module
+6.1.1 Description <br/>
+Modul ini digunakan untuk merestart game dengan menload ulang scene gameplay. Modul ini terdiri dari script RestartMomen.cs <br/>
+
+6.1.2 How to use <br/>
+Tambahkan script RestartMomen.cs pada button untuk me-restart game
+
+### 6.2 Progress Data Module
+6.2.1 Description <br/>
+Modul ini digunakan untuk mendaftar variabel apa saja yang perlu disimpan progressnya. Modul ini terdiri dari script UserProgressData.cs dan UserDataManager.cs <br/>
+
+6.2.2 How to use <br/>
+Tambahkan script UserProgressData.cs untuk mendata variabel apa saja yang perlu disimpan. Kemudian tambahkan UserDataManager.cs untuk mengatur loading user progress data dari local maupun cloud dengan bantuan firebase <br/>
+
